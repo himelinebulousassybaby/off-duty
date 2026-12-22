@@ -1,0 +1,50 @@
+{
+ "name": "Off Duty Studio",
+ "short_name": "Off Duty",
+ "lang": "vi",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "standalone",
+ "background_color": "#25121d",
+ "theme_color": "#25121d",
+ "description": "Studio riêng của Nàng Thơ Off Duty",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Duyệt video",
+   "url": "./#duyet"
+  },
+  {
+   "name": "Sản phẩm",
+   "url": "./#sanpham"
+  }
+ ],
+ "share_target": {
+  "action": "./",
+  "method": "GET",
+  "params": {
+   "title": "title",
+   "text": "text",
+   "url": "url"
+  },
+  "enctype": "application/x-www-form-urlencoded"
+ }
+}
