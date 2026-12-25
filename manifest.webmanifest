@@ -6,8 +6,8 @@
  "scope": "./",
  "id": "./",
  "display": "standalone",
- "background_color": "#25121d",
- "theme_color": "#25121d",
+ "background_color": "#3e331e",
+ "theme_color": "#3e331e",
  "description": "Studio riêng của Nàng Thơ Off Duty",
  "icons": [
   {
